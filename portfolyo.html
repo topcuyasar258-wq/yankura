@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yankura Portföy – Tamamladığımız marka, dijital, video ve tasarım projeleri.">
+  <title>Portföy | Yankura</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Filter */
+    .portfolio-filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+    .filter-btn{padding:10px 22px;border-radius:100px;font-family:var(--font-head);font-size:.85rem;font-weight:600;cursor:pointer;border:1.5px solid var(--border);color:var(--grey-2);background:transparent;transition:var(--transition)}
+    .filter-btn.active,.filter-btn:hover{background:var(--accent);border-color:var(--accent);color:#000}
+
+    /* Grid */
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .portfolio-item{border-radius:var(--radius-lg);overflow:hidden;position:relative;aspect-ratio:4/3;cursor:pointer}
+    .portfolio-item[style*="none"]{display:none!important}
+    .p-bg{width:100%;height:100%;transition:transform .45s ease}
+    .portfolio-item:hover .p-bg{transform:scale(1.06)}
+    .p-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.2) 60%,transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:28px;transition:opacity .3s ease}
+    .p-cat{display:inline-block;font-family:var(--font-head);font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--accent);color:#000;padding:3px 10px;border-radius:100px;margin-bottom:8px}
+    .p-title{font-family:var(--font-head);font-weight:700;font-size:1.1rem;color:#fff;margin-bottom:16px}
+    .p-btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-head);font-size:.8rem;font-weight:600;color:var(--accent);opacity:0;transform:translateY(8px);transition:var(--transition)}
+    .portfolio-item:hover .p-btn{opacity:1;transform:translateY(0)}
+
+    @media(max-width:1024px){.portfolio-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.portfolio-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="container">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo"><img src="assets/images/logo.svg" alt="Yankura Logo"></a>
+      <div class="nav__links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="portfolyo.html" class="active">Portföy</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+      <a href="iletisim.html" class="btn btn--primary nav__cta">Projenizi Başlatalım</a>
+      <button class="nav__hamburger" aria-label="Menüyü aç/kapat" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav__mobile">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="hizmetler.html">Hizmetler</a>
+      <a href="portfolyo.html" class="active">Portföy</a>
+      <a href="iletisim.html">İletişim</a>
+      <a href="iletisim.html" class="btn btn--primary" style="margin-top:20px;width:100%;justify-content:center">Projenizi Başlatalım</a>
+    </nav>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="hero__bg-text">PORTFÖY</div>
+  <div class="container">
+    <span class="section-label page-hero__label">İşlerimiz</span>
+    <h1>Projelerimiz</h1>
+    <p>Her proje, markanın büyümesi için titizlikle tasarlandı. İşte öne çıkan çalışmalarımızdan bazıları.</p>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section">
+  <div class="container">
+
+    <!-- Filter -->
+    <div class="portfolio-filter" role="tablist">
+      <button class="filter-btn active" data-filter="all" role="tab">Tümü</button>
+      <button class="filter-btn" data-filter="marka" role="tab">Marka</button>
+      <button class="filter-btn" data-filter="dijital" role="tab">Dijital</button>
+      <button class="filter-btn" data-filter="video" role="tab">Video</button>
+      <button class="filter-btn" data-filter="tasarim" role="tab">Tasarım</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="portfolio-grid">
+
+      <div class="portfolio-item reveal" data-category="marka">
+        <div class="p-bg" style="background:linear-gradient(135deg,#0f0c29,#302b63,#24243e)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Marka</span>
+          <div class="p-title">Nova Tech — Marka Kimliği</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="dijital">
+        <div class="p-bg" style="background:linear-gradient(135deg,#1a0000,#4d0000,#800000)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Dijital</span>
+          <div class="p-title">Aroma Coffee — Sosyal Medya</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="tasarim">
+        <div class="p-bg" style="background:linear-gradient(135deg,#001a00,#003300,#006600)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Tasarım</span>
+          <div class="p-title">GreenVest — Web Tasarım</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="video">
+        <div class="p-bg" style="background:linear-gradient(135deg,#1a1a00,#404000,#666600)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Video</span>
+          <div class="p-title">Lumina — Reklam Filmi</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="marka">
+        <div class="p-bg" style="background:linear-gradient(135deg,#00001a,#000040,#000080)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Marka</span>
+          <div class="p-title">Pulse Fintech — Kurumsal Kimlik</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="dijital">
+        <div class="p-bg" style="background:linear-gradient(135deg,#1a001a,#330033,#660066)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Dijital</span>
+          <div class="p-title">StyleBox — Dijital Kampanya</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="video">
+        <div class="p-bg" style="background:linear-gradient(135deg,#0d1117,#161b22,#21262d)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Video</span>
+          <div class="p-title">TechPark — Tanıtım Filmi</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="tasarim">
+        <div class="p-bg" style="background:linear-gradient(135deg,#1a0a00,#3d1a00,#7a3400)"></div>
+        <div class="p-overlay">
+          <span class="p-cat">Tasarım</span>
+          <div class="p-title">Ember Café — Ambalaj Tasarımı</div>
+          <span class="p-btn">Detayları Gör →</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section--alt">
+  <div class="container" style="text-align:center">
+    <div class="reveal">
+      <span class="section-label">Sıradaki Proje</span>
+      <h2 class="section-title">Projeniz portföyümüzde olsun mu?</h2>
+      <p style="max-width:480px;margin:0 auto 32px;font-size:1.05rem">Fikrinizi paylaşın, birlikte nasıl hayata geçireceğimizi konuşalım.</p>
+      <a href="iletisim.html" class="btn btn--primary">Projenizi Anlatın</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html"><img src="assets/images/logo.svg" alt="Yankura"></a>
+        <p>Stratejik düşünce ve yaratıcı çözümlerle markanızı öne çıkarıyoruz. 2016'dan bu yana.</p>
+        <div class="footer__social" style="margin-top:20px">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="X"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20L20 4"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col"><h4>Sayfalar</h4><ul><li><a href="index.html">Ana Sayfa</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="hizmetler.html">Hizmetler</a></li><li><a href="portfolyo.html">Portföy</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+      <div class="footer__col"><h4>Hizmetler</h4><ul><li><a href="hizmetler.html">Marka Stratejisi</a></li><li><a href="hizmetler.html">Dijital Pazarlama</a></li><li><a href="hizmetler.html">Sosyal Medya</a></li><li><a href="hizmetler.html">Yaratıcı Tasarım</a></li><li><a href="hizmetler.html">Video Prodüksiyon</a></li></ul></div>
+      <div class="footer__col"><h4>İletişim</h4><ul><li><a href="mailto:info@yankura.com">info@yankura.com</a></li><li><a href="tel:+902121234567">+90 212 123 45 67</a></li><li><a href="#">Levent, İstanbul</a></li><li><a href="#">Pzt–Cum: 09:00–18:00</a></li></ul></div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2024 Yankura Reklam Ajansı. Tüm hakları saklıdır.</p>
+      <p>Tasarım &amp; Geliştirme: Yankura</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
