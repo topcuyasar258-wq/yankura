@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yankura Reklam Ajansı – Stratejik düşünce, yaratıcı çözümler. Markanızı yeniden tanımlıyoruz.">
+  <title>Yankura | Reklam Ajansı</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .ticker-wrap{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:16px 0;background:var(--bg-2)}
+    .ticker{display:flex;white-space:nowrap;animation:ticker 28s linear infinite}
+    .ticker__item{font-family:var(--font-head);font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--grey-3);padding:0 32px}
+    .ticker__item .dot{color:var(--accent);margin:0 8px}
+    @keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+    .stats-row{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden}
+    .stat-item{padding:48px 28px;text-align:center;border-right:1px solid var(--border);transition:background var(--transition)}
+    .stat-item:last-child{border-right:none}
+    .stat-item:hover{background:var(--bg-3)}
+    .stat-number{color:var(--accent)}
+    .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .svc-card{background:var(--bg-3);border:1px solid var(--border);border-radius:var(--radius-lg);padding:36px;transition:border-color var(--transition),transform var(--transition)}
+    .svc-card:hover{border-color:rgba(232,255,0,.3);transform:translateY(-6px)}
+    .svc-icon{width:52px;height:52px;background:rgba(232,255,0,.07);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+    .svc-icon svg{width:26px;height:26px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .svc-card h3{margin-bottom:10px;font-size:1.15rem}.svc-card p{font-size:.92rem;line-height:1.75}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .work-item{border-radius:var(--radius-lg);overflow:hidden;position:relative;aspect-ratio:4/3}
+    .work-item__bg{width:100%;height:100%;transition:transform .45s ease}
+    .work-item:hover .work-item__bg{transform:scale(1.06)}
+    .work-item__info{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,transparent 60%);display:flex;flex-direction:column;justify-content:flex-end;padding:28px}
+    .work-cat{font-family:var(--font-head);font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+    .work-title{font-family:var(--font-head);font-size:1.1rem;font-weight:700;color:#fff}
+    .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .testi-card{background:var(--bg-3);border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px}
+    .testi-stars{color:var(--accent);font-size:1rem;letter-spacing:3px;margin-bottom:18px}
+    .testi-quote{font-size:.93rem;line-height:1.8;color:var(--grey-2);font-style:italic;margin-bottom:24px}
+    .testi-author{display:flex;align-items:center;gap:14px}
+    .testi-avatar{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:700;font-size:.85rem;color:#000;flex-shrink:0}
+    .testi-name{font-family:var(--font-head);font-weight:600;font-size:.88rem;color:var(--white)}
+    .testi-role{font-size:.78rem;color:var(--grey-2)}
+    .cta-banner{background:var(--accent);border-radius:20px;padding:72px 64px;display:flex;align-items:center;justify-content:space-between;gap:32px}
+    .cta-banner h2{color:#000;max-width:480px;font-size:clamp(1.8rem,3vw,2.5rem)}
+    .btn--dark{background:#000;color:#fff}
+    .btn--dark:hover{background:#111;transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+    @media(max-width:1024px){.stats-row{grid-template-columns:repeat(2,1fr)}.svc-grid,.work-grid,.testi-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:768px){.stats-row{grid-template-columns:1fr 1fr}.svc-grid,.work-grid,.testi-grid{grid-template-columns:1fr}.cta-banner{flex-direction:column;padding:48px 28px;text-align:center}}
+  </style>
+</head>
+<body>
+<nav class="nav" id="nav"><div class="container"><div class="nav__inner"><a href="index.html" class="nav__logo"><img src="assets/images/logo.svg" alt="Yankura Logo"></a><div class="nav__links"><a href="index.html" class="active">Ana Sayfa</a><a href="hakkimizda.html">Hakkımızda</a><a href="hizmetler.html">Hizmetler</a><a href="portfolyo.html">Portföy</a><a href="iletisim.html">İletişim</a></div><a href="iletisim.html" class="btn btn--primary nav__cta">Projenizi Başlatalım</a><button class="nav__hamburger" aria-label="Menüyü aç/kapat" aria-expanded="false"><span></span><span></span><span></span></button></div><nav class="nav__mobile"><a href="index.html">Ana Sayfa</a><a href="hakkimizda.html">Hakkımızda</a><a href="hizmetler.html">Hizmetler</a><a href="portfolyo.html">Portföy</a><a href="iletisim.html">İletişim</a></nav></div></nav>
+
+<section class="hero"><div class="hero__bg-text">YANKURA</div><div class="container"><div class="hero__content reveal">
+  <span class="tag" style="margin-bottom:28px;display:inline-block">&#9679; İstanbul Merkezli Reklam Ajansı</span>
+  <h1>Markanızı<br><span class="accent">Yeniden</span><br>Tanımlıyoruz.</h1>
+  <p style="margin-top:24px;max-width:520px;font-size:1.1rem">Stratejik düşünce, yaratıcı çözümler. Yankura ile markanız rakiplerinizin önüne geçer.</p>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:40px"><a href="portfolyo.html" class="btn btn--primary">Projelerimizi Keşfet</a><a href="iletisim.html" class="btn btn--outline">Bizimle Çalış &rarr;</a></div>
+</div></div></section>
+
+<div class="ticker-wrap"><div class="ticker"><span class="ticker__item">MARKA STRATEJİSİ<span class="dot">·</span>YARATICI TASARIM<span class="dot">·</span>DİJİTAL PAZARLAMA<span class="dot">·</span>SOSYAL MEDYA<span class="dot">·</span>SEO<span class="dot">·</span>İÇERİK ÜRETİMİ<span class="dot">·</span>VIDEO PRODÜKSIYON<span class="dot">·</span>WEB TASARIM<span class="dot">·</span></span><span class="ticker__item" aria-hidden="true">MARKA STRATEJİSİ<span class="dot">·</span>YARATICI TASARIM<span class="dot">·</span>DİJİTAL PAZARLAMA<span class="dot">·</span>SOSYAL MEDYA<span class="dot">·</span>SEO<span class="dot">·</span>İÇERİK ÜRETİMİ<span class="dot">·</span>VIDEO PRODÜKSIYON<span class="dot">·</span>WEB TASARIM<span class="dot">·</span></span></div></div>
+
+<section class="section"><div class="container"><div class="stats-row stagger">
+  <div class="stat-item"><div class="stat-number"><span data-count="150" data-suffix="+">0</span></div><div class="stat-label">Tamamlanan Proje</div></div>
+  <div class="stat-item"><div class="stat-number"><span data-count="8" data-suffix=" Yıl">0</span></div><div class="stat-label">Sektör Deneyimi</div></div>
+  <div class="stat-item"><div class="stat-number"><span data-count="50" data-suffix="+">0</span></div><div class="stat-label">Güvenen Marka</div></div>
+  <div class="stat-item"><div class="stat-number"><span data-count="98" data-suffix="%">0</span></div><div class="stat-label">Müşteri Memnuniyeti</div></div>
+</div></div></section>
+
+<section class="section section--alt"><div class="container">
+  <div class="reveal"><span class="section-label">Hizmetlerimiz</span><h2 class="section-title">Ne yapıyoruz?</h2><p class="section-desc">Markalar için uçtan uca yaratıcı ve dijital çözümler sunuyoruz.</p></div>
+  <div class="svc-grid stagger">
+    <div class="svc-card"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div><h3>Marka Stratejisi</h3><p>Marka kimliği, konumlandırma ve kapsamlı marka rehberi ile sizi rakiplerinizden ayırıyoruz.</p><a href="hizmetler.html" class="btn btn--ghost">Detaylar <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+    <div class="svc-card"><div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Dijital Pazarlama</h3><p>SEO, SEM, e-posta pazarlama ve veri odaklı analitik ile dijital büyümenizi hızlandırıyoruz.</p><a href="hizmetler.html" class="btn btn--ghost">Detaylar <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+    <div class="svc-card"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div><h3>Yaratıcı Tasarım</h3><p>Logo, kurumsal kimlik ve baskı tasarımıyla markanıza görsel bir güç katıyoruz.</p><a href="hizmetler.html" class="btn btn--ghost">Detaylar <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+  </div>
+  <div style="text-align:center;margin-top:40px"><a href="hizmetler.html" class="btn btn--outline">Tüm Hizmetleri Gör</a></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="reveal"><span class="section-label">Öne Çıkan Projeler</span><h2 class="section-title">İşlerimizden Seçkiler</h2><p class="section-desc">Her proje, markanın sesini bulması için titizlikle tasarlandı.</p></div>
+  <div class="work-grid stagger">
+    <div class="work-item"><div class="work-item__bg" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)"></div><div class="work-item__info"><div class="work-cat">Marka Kimliği</div><div class="work-title">Nova Tech Rebrand</div></div></div>
+    <div class="work-item"><div class="work-item__bg" style="background:linear-gradient(135deg,#1a0a00,#3d1a00,#6b3500)"></div><div class="work-item__info"><div class="work-cat">Dijital Kampanya</div><div class="work-title">Aroma Coffee × Social</div></div></div>
+    <div class="work-item"><div class="work-item__bg" style="background:linear-gradient(135deg,#001a00,#003300,#006600)"></div><div class="work-item__info"><div class="work-cat">Web Tasarım</div><div class="work-title">GreenVest Platform</div></div></div>
+  </div>
+  <div style="text-align:center;margin-top:40px"><a href="portfolyo.html" class="btn btn--outline">Tüm Projeleri Gör</a></div>
+</div></section>
+
+<section class="section section--alt"><div class="container">
+  <div class="reveal" style="text-align:center;margin-bottom:48px"><span class="section-label">Müşteri Görüşleri</span><h2 class="section-title">Onlar ne diyor?</h2></div>
+  <div class="testi-grid stagger">
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-quote">“Yankura ile çalışmak işimizin seyrini değiştirdi. Marka kimliğimiz artık çok daha güçlü ve tutarlı.”</p><div class="testi-author"><div class="testi-avatar" style="background:#E8FF00">AK</div><div><div class="testi-name">Ahmet Kaya</div><div class="testi-role">CEO, Nova Tech A.Ş.</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-quote">“Sosyal medya stratejimizi sıfırdan oluşturdular. Kesinlikle tavsiye ederim.”</p><div class="testi-author"><div class="testi-avatar" style="background:#00d4aa">SY</div><div><div class="testi-name">Selin Yıldız</div><div class="testi-role">Pazarlama Müdürü, Aroma Coffee</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-quote">“Web sitemizi ve kurumsal kimliğimizi komple yenilediler. Muazzam destek.”</p><div class="testi-author"><div class="testi-avatar" style="background:#7c3aed">MÖ</div><div><div class="testi-name">Mert Öztürk</div><div class="testi-role">Kurucu, GreenVest</div></div></div></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container"><div class="cta-banner reveal"><h2>Hayalinizdeki projeyi<br>birlikte hayata geçirelim.</h2><a href="iletisim.html" class="btn btn--dark" style="white-space:nowrap;flex-shrink:0">Hemen Başlayalım &rarr;</a></div></div></section>
+
+<footer class="footer"><div class="container"><div class="footer__grid">
+  <div class="footer__brand"><a href="index.html"><img src="assets/images/logo.svg" alt="Yankura"></a><p>Stratejik düşünce ve yaratıcı çözümlerle markanızı öne çıkarıyoruz. 2016'dan bu yana.</p><div class="footer__social" style="margin-top:20px"><a href="#" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="#" aria-label="LinkedIn"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a href="#" aria-label="X"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20L20 4"/></svg></a></div></div>
+  <div class="footer__col"><h4>Sayfalar</h4><ul><li><a href="index.html">Ana Sayfa</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="hizmetler.html">Hizmetler</a></li><li><a href="portfolyo.html">Portföy</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+  <div class="footer__col"><h4>Hizmetler</h4><ul><li><a href="hizmetler.html">Marka Stratejisi</a></li><li><a href="hizmetler.html">Dijital Pazarlama</a></li><li><a href="hizmetler.html">Sosyal Medya</a></li><li><a href="hizmetler.html">Yaratıcı Tasarım</a></li><li><a href="hizmetler.html">Video Prodüksiyon</a></li></ul></div>
+  <div class="footer__col"><h4>İletişim</h4><ul><li><a href="mailto:info@yankura.com">info@yankura.com</a></li><li><a href="tel:+902121234567">+90 212 123 45 67</a></li><li><a href="#">Levent, İstanbul</a></li></ul></div>
+</div><div class="footer__bottom"><p>&copy; 2024 Yankura Reklam Ajansı. Tüm hakları saklıdır.</p><p>Tasarım: Yankura</p></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

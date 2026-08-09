@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yankura Hakkımızda – 2016'dan bu yana markalara yaratıcı ve stratejik çözümler sunuyoruz.">
+  <title>Hakkımızda | Yankura</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+    .story-visual{background:linear-gradient(135deg,#111 0%,#1a1a1a 100%);border:1px solid var(--border);border-radius:20px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .story-visual__num{font-family:var(--font-head);font-size:clamp(4rem,10vw,8rem);font-weight:900;color:rgba(255,255,255,.04);position:absolute}
+    .story-visual__badge{background:var(--accent);color:#000;font-family:var(--font-head);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:12px 24px;border-radius:8px;position:relative;z-index:1}
+    .story-text p{color:var(--grey-2);line-height:1.85;margin-bottom:18px;font-size:.97rem}
+    .values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .value-card{background:var(--bg-3);border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px 28px;text-align:center;transition:border-color var(--transition),transform var(--transition)}
+    .value-card:hover{border-color:rgba(232,255,0,.3);transform:translateY(-6px)}
+    .value-icon{width:56px;height:56px;border-radius:14px;background:rgba(232,255,0,.07);display:flex;align-items:center;justify-content:center;margin:0 auto 20px}
+    .value-icon svg{width:28px;height:28px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .value-card h3{font-size:1.05rem;margin-bottom:10px}.value-card p{font-size:.88rem;line-height:1.7}
+    .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .team-card{background:var(--bg-3);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px 24px;text-align:center;transition:border-color var(--transition),transform var(--transition)}
+    .team-card:hover{border-color:rgba(232,255,0,.3);transform:translateY(-6px)}
+    .team-avatar{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:700;font-size:1.3rem;color:#000;margin:0 auto 18px}
+    .team-card h3{font-size:1rem;margin-bottom:6px}.team-card p{font-size:.82rem}
+    .awards-strip{background:var(--bg-3);border:1px solid var(--border);border-radius:var(--radius-lg);padding:36px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-around}
+    .award-item{text-align:center}.award-year{font-family:var(--font-head);font-size:.7rem;color:var(--accent);letter-spacing:.2em;text-transform:uppercase;margin-bottom:6px}.award-name{font-family:var(--font-head);font-weight:600;font-size:.9rem;color:var(--white)}.award-org{font-size:.78rem;color:var(--grey-2);margin-top:4px}
+    @media(max-width:1024px){.story-grid{gap:40px}.values-grid,.team-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:768px){.story-grid{grid-template-columns:1fr}.story-visual{aspect-ratio:16/9}.values-grid,.team-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:480px){.values-grid,.team-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<nav class="nav" id="nav"><div class="container"><div class="nav__inner"><a href="index.html" class="nav__logo"><img src="assets/images/logo.svg" alt="Yankura Logo"></a><div class="nav__links"><a href="index.html">Ana Sayfa</a><a href="hakkimizda.html" class="active">Hakkımızda</a><a href="hizmetler.html">Hizmetler</a><a href="portfolyo.html">Portföy</a><a href="iletisim.html">İletişim</a></div><a href="iletisim.html" class="btn btn--primary nav__cta">Projenizi Başlatalım</a><button class="nav__hamburger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button></div><nav class="nav__mobile"><a href="index.html">Ana Sayfa</a><a href="hakkimizda.html">Hakkımızda</a><a href="hizmetler.html">Hizmetler</a><a href="portfolyo.html">Portföy</a><a href="iletisim.html">İletişim</a></nav></div></nav>
+
+<section class="page-hero"><div class="hero__bg-text">BİZ</div><div class="container"><span class="section-label page-hero__label">Hakkımızda</span><h1>Biz Kimiz?</h1><p>Yaratıcılığı stratejiyle birleştiren, markaları büyüten bir ekibiz. 2016'dan bu yana 50+ markaya değer katıyoruz.</p></div></section>
+
+<section class="section"><div class="container"><div class="story-grid">
+  <div class="story-visual reveal-left"><div class="story-visual__num">2016</div><div class="story-visual__badge">Kuruluş: 2016</div></div>
+  <div class="story-text reveal-right"><span class="section-label">Hikayemiz</span><h2 class="section-title">Sıfırdan bugüne</h2><div class="divider"></div>
+    <p>Yankura, 2016 yılında İstanbul'da küçük ama tutkulu bir ekip tarafından kuruldu. Markaların gerçek potansiyelini ortaya çıkarmak tek hedefimiz.</p>
+    <p>Başlangıçta yalnızca logo ve kurumsal kimlik hizmetleri sunarken, dijital pazarlama, sosyal medya, video prodüksiyon ve web geliştirme alanlarına genişledik.</p>
+    <p>Bugün 15 kişilik uzman ekibimizle her ölçekte markaya hizmet veriyoruz.</p>
+    <a href="iletisim.html" class="btn btn--primary" style="margin-top:24px">Bizimle Çalışın</a>
+  </div>
+</div></div></section>
+
+<section class="section section--alt"><div class="container">
+  <div class="reveal" style="text-align:center;margin-bottom:48px"><span class="section-label">Değerlerimiz</span><h2 class="section-title">Bizi biz yapan değerler</h2></div>
+  <div class="values-grid stagger">
+    <div class="value-card"><div class="value-icon"><svg viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg></div><h3>Yaratıcılık</h3><p>Her projede alışılmışın dışına çıkıyor, özgün çözümler üretiyoruz.</p></div>
+    <div class="value-card"><div class="value-icon"><svg viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2zm0 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2m0 0V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2z"/></svg></div><h3>Strateji</h3><p>Veri ve içgörü odaklı yaklaşımızla her kararı bilinçli atıyoruz.</p></div>
+    <div class="value-card"><div class="value-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div><h3>Dürüstlük</h3><p>Şeffaf ve dürüst iletişim kuruyoruz. Güven temelimizdir.</p></div>
+    <div class="value-card"><div class="value-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><h3>Sonuç Odaklılık</h3><p>Her projeyi somut, ölçülebilir hedeflerle yönetiyoruz.</p></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="reveal" style="text-align:center;margin-bottom:48px"><span class="section-label">Ekibimiz</span><h2 class="section-title">Arkamızdaki güç</h2></div>
+  <div class="team-grid stagger">
+    <div class="team-card"><div class="team-avatar" style="background:#E8FF00">CY</div><h3>Can Yılmaz</h3><p>Kurucu &amp; Kreatif Direktör</p></div>
+    <div class="team-card"><div class="team-avatar" style="background:#00d4aa">EA</div><h3>Elif Arslan</h3><p>Strateji &amp; Marka Danışmanı</p></div>
+    <div class="team-card"><div class="team-avatar" style="background:#7c3aed">BK</div><h3>Barış Koç</h3><p>Dijital Pazarlama Lideri</p></div>
+    <div class="team-card"><div class="team-avatar" style="background:#f97316">ZD</div><h3>Zeynep Demir</h3><p>Kıdemli UI/UX Tasarımcısı</p></div>
+  </div>
+</div></section>
+
+<section class="section section--alt"><div class="container">
+  <div class="reveal" style="text-align:center;margin-bottom:40px"><span class="section-label">Ödüller</span><h2 class="section-title">Sektörün tanıdığı marka</h2></div>
+  <div class="awards-strip reveal">
+    <div class="award-item"><div class="award-year">2023</div><div class="award-name">En İyi Dijital Ajans</div><div class="award-org">IAB Turkey</div></div>
+    <div class="award-item"><div class="award-year">2022</div><div class="award-name">Yılın Kreatif Ekibi</div><div class="award-org">Reklamcılar Derneği</div></div>
+    <div class="award-item"><div class="award-year">2021</div><div class="award-name">Altın Marka Ödülü</div><div class="award-org">Marka Zirvesi</div></div>
+    <div class="award-item"><div class="award-year">2020</div><div class="award-name">En İnovatif Ajans</div><div class="award-org">Dijital Türkiye</div></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container" style="text-align:center"><div class="reveal"><span class="section-label">Bir Sonraki Adım</span><h2 class="section-title">Birlikte çalışalım mı?</h2><p style="max-width:480px;margin:0 auto 32px;font-size:1.05rem">Projenizi anlatın, size özel çözüm önerimizi sunalım.</p><a href="iletisim.html" class="btn btn--primary">İletişime Geçin</a></div></div></section>
+
+<footer class="footer"><div class="container"><div class="footer__grid">
+  <div class="footer__brand"><a href="index.html"><img src="assets/images/logo.svg" alt="Yankura"></a><p>Stratejik düşünce ve yaratıcı çözümlerle markanızı öne çıkarıyoruz.</p><div class="footer__social" style="margin-top:20px"><a href="#" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg></a><a href="#" aria-label="LinkedIn"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></div></div>
+  <div class="footer__col"><h4>Sayfalar</h4><ul><li><a href="index.html">Ana Sayfa</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="hizmetler.html">Hizmetler</a></li><li><a href="portfolyo.html">Portföy</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+  <div class="footer__col"><h4>Hizmetler</h4><ul><li><a href="hizmetler.html">Marka Stratejisi</a></li><li><a href="hizmetler.html">Dijital Pazarlama</a></li><li><a href="hizmetler.html">Yaratıcı Tasarım</a></li></ul></div>
+  <div class="footer__col"><h4>İletişim</h4><ul><li><a href="mailto:info@yankura.com">info@yankura.com</a></li><li><a href="tel:+902121234567">+90 212 123 45 67</a></li><li><a href="#">Levent, İstanbul</a></li></ul></div>
+</div><div class="footer__bottom"><p>&copy; 2024 Yankura. Tüm hakları saklıdır.</p><p>Tasarım: Yankura</p></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
